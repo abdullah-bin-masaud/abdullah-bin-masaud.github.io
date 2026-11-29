@@ -146,6 +146,33 @@ const PROJECTS = [
  },
  {
   "field": "software",
+  "repo": "inventory-api",
+  "title": "Inventory Management REST API",
+  "desc": "FastAPI backend with JWT auth and admin/staff roles, stock movements with an audit trail, low-stock alerts and reports. SQLAlchemy 2.0, pytest, Docker and GitHub Actions CI.",
+  "tags": [
+   "FastAPI",
+   "SQLAlchemy",
+   "JWT",
+   "Docker",
+   "CI/CD"
+  ],
+  "featured": true
+ },
+ {
+  "field": "software",
+  "repo": "ats-resume-matcher",
+  "title": "ATS Resume Matcher",
+  "desc": "Flask web app and REST API that scores a resume PDF against a job description like an applicant tracking system, listing matched and missing skills. Tested, Dockerized, CI.",
+  "tags": [
+   "Flask",
+   "REST API",
+   "pytest",
+   "Docker"
+  ],
+  "featured": false
+ },
+ {
+  "field": "software",
   "repo": "Flask-REST-API-Testing",
   "title": "REST API Quality Validation",
   "desc": "Validation of response codes, payloads, latency and concurrent-client edge cases.",
