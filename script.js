@@ -15,6 +15,18 @@ const PROJECTS = [
  },
  {
   "field": "ai",
+  "repo": "it-job-market-insights",
+  "title": "IT Job Market Insights",
+  "desc": "Data analysis of 2,081 IT job postings from 411 companies: most requested skills, junior vs senior share and remote vs local hiring, with a reproducible pandas pipeline and charts.",
+  "tags": [
+   "Python",
+   "Pandas",
+   "Matplotlib"
+  ],
+  "featured": false
+ },
+ {
+  "field": "ai",
   "repo": "AI-Medical-Image-Segmentation",
   "title": "Medical Image Segmentation",
   "desc": "CNN pipeline for region-of-interest segmentation with data augmentation, evaluated using Dice and IoU.",
